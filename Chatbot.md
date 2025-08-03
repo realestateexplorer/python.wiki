@@ -1,4 +1,10 @@
 [How to Build Reliable AI Agents in 2025](https://www.youtube.com/watch?v=T1Lowy1mnEg)
+
+[Build an AI Chatbot with Python | Start-to-finish beginner friendly project walkthrough](https://www.youtube.com/watch?v=9REJ66cRlCM)
+
+[Advanced AI Chatbot in Python - PyTorch Tutorial](https://www.youtube.com/watch?v=a040VmmO-AY&t=40s)
+
+[Create AI Chatbots for Local Businesses (Even If You're a Beginner)](https://www.youtube.com/watch?v=OJPK81VmjiE)
 ***
 create python code for AI chat bot
 ***
