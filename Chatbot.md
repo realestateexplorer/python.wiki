@@ -1,3 +1,5 @@
+[How to Build Reliable AI Agents in 2025](https://www.youtube.com/watch?v=T1Lowy1mnEg)
+***
 create python code for AI chat bot
 ***
 Of course! Creating an "AI" chatbot can mean many different things, from a simple rule-based bot to a powerful one connected to a Large Language Model (LLM) like GPT.
