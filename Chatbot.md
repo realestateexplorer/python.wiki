@@ -14,6 +14,8 @@
 
 [https://github.com/github-samples/planventure/?tab=readme-ov-file](https://github.com/github-samples/planventure/?tab=readme-ov-file)
 
+[Can Copilot Learn My Coding Style?](https://www.youtube.com/watch?v=QLaF0Ry45fo)
+
 ***
 create python code for AI chat bot
 ***
