@@ -5,6 +5,13 @@
 [Advanced AI Chatbot in Python - PyTorch Tutorial](https://www.youtube.com/watch?v=a040VmmO-AY&t=40s)
 
 [Create AI Chatbots for Local Businesses (Even If You're a Beginner)](https://www.youtube.com/watch?v=OJPK81VmjiE)
+
+[https://github.com/acstrahl/chatbot_demo/blob/main/README.md](https://github.com/acstrahl/chatbot_demo/blob/main/README.md)
+
+[PostgreSQL on Render.com & pgAdmin tutorial](https://www.youtube.com/watch?v=-h7QSvQrafM)
+
+[How to use GitHub Copilot (the complete beginner's guide)](https://www.youtube.com/watch?v=SJqGYwRq0uc&t=3834s)
+
 ***
 create python code for AI chat bot
 ***
