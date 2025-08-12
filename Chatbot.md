@@ -12,6 +12,8 @@
 
 [How to use GitHub Copilot (the complete beginner's guide)](https://www.youtube.com/watch?v=SJqGYwRq0uc&t=3834s)
 
+[https://github.com/github-samples/planventure/?tab=readme-ov-file](https://github.com/github-samples/planventure/?tab=readme-ov-file)
+
 ***
 create python code for AI chat bot
 ***
